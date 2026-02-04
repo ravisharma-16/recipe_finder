@@ -1,0 +1,206 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;     
+  background-image: url('/food_image.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.header {
+  width: 100%;
+  padding: 16px 32px;
+  /* background-image: linear-gradient(90.2deg, rgba(1,47,95,1) -0.4%, rgba(56,141,217,1) 106.1%); */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.header button {
+  background: none;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 20px 20px 15px rgb(0, 0, 0,0.4);
+}
+
+.header button:hover {
+  background:transparent;
+  border: 4px solid black;
+  color: black;
+  box-shadow: 0 0 15px rgb(0, 0, 0,0.2);
+}
+
+
+.container
+{
+  height:50vh;
+  display: flex;
+  margin-top: 150px;
+ background-image: linear-gradient( 90.2deg,  rgba(1,47,95,1) -0.4%, rgba(56,141,217,1) 106.1% );
+  border-radius: 25px;
+  box-shadow: 120px 120px 10px rgba(0, 0, 0, 0.6);
+  transition: all 0.3s ease-in-out;
+}
+
+.container:hover
+{
+  transform: scale(1.2);
+   box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.search
+{
+  width: 450px;
+}
+.search h1
+{
+  display: block;
+  text-align: center;
+  width: 400px;
+  font-size: 2rem;
+  margin-top: 2px;
+  padding: 12px 12px;
+  height: 80px;
+  border-radius: 25px;
+}
+
+.input-group
+{
+  display: flex;
+  margin-top: 20px;
+  /* justify-content: space-around; */
+  height:50px;
+}
+
+.input-group input
+{
+  
+  width:300px ;
+  padding: 4px;
+  margin-left: 14px;
+  margin-right: 14px;
+  border:none;
+  border-bottom: 2px solid black;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: black;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+.input-group input:focus
+{
+  border-bottom-color: red;
+}
+
+.input-group input:hover
+{
+  border-bottom-color: red;
+}
+.input-group button
+{
+  border: 4px solid whitesmoke;
+  color: white;
+  border-radius:15px ;
+  width: 80px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 20px 20px 15px rgb(0, 0, 0,0.2);
+}
+
+.input-group button:hover
+{
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgb(0, 0, 0,0.2);
+  background-color: rgb(107, 107, 12);
+  color: black;
+}
+
+.recipe-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));  /* set to coloum all recipes */
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.recipe-card {
+  background-image: linear-gradient( 90.2deg,  rgba(1,47,95,1) -0.4%, rgba(56,141,217,1) 106.1% );
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 12px 12px 15px rgba(0, 0, 0, 0.6);
+  text-align: left;
+  transition: all 0.3s ease-in-out;
+}
+
+.recipe-card:hover
+{
+  transform: scale(0.8);
+}
+
+.recipe-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.recipe-card h3 {
+  margin: 10px 0 5px;
+  color: azure;
+}
+
+.recipe-card p {
+  margin: 5px 0;
+}
+
+.recipe-card a {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.loading
+{
+  margin-top: 10px;
+  margin-left: 20px;
+  font-size: 2rem;
+  color: azure;
+}
+
+.heart-btn {
+  font-size: 20px;
+  padding: 3px;
+  border: 2px solid red;
+  border-radius: 50%;
+  background-color: transparent;
+  color: red;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.heart-btn.liked {
+  background-color: red;
+  color: white;
+  border-color: red;
+  transform: scale(1.1);
+}
+
+
